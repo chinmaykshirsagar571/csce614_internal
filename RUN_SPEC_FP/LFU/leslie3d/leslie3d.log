@@ -1,0 +1,8 @@
+[H] Starting zsim, built Wed Oct 29 17:39:28 CDT 2025 (rev no git repo)
+[H] Creating global segment, 1024 MBs
+[H] Global segment shmid = 589844
+[H] Deadlock detection ON
+open() failed: No such file or directory
+[H] Panic on build/opt/zsim_harness.cpp:277: Could not open input redirection file $CPU2006DATA/leslie3d/leslie3d.in
+[H] Child 350846 done
+[H] Panic on build/opt/zsim_harness.cpp:118: Child issued a panic, killing simulation

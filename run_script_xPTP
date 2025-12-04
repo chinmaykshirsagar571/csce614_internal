@@ -1,0 +1,22 @@
+./hw4runscript SPEC bzip2 xPTP
+./hw4runscript SPEC gcc xPTP
+./hw4runscript SPEC mcf xPTP
+./hw4runscript SPEC hmmer xPTP
+./hw4runscript SPEC sjeng xPTP
+./hw4runscript SPEC libquantum xPTP
+
+./hw4runscript SPEC milc xPTP
+./hw4runscript SPEC cactusADM xPTP
+./hw4runscript SPEC leslie3d xPTP
+./hw4runscript SPEC namd xPTP
+./hw4runscript SPEC soplex xPTP
+./hw4runscript SPEC calculix xPTP
+./hw4runscript SPEC lbm xPTP
+
+./hw4runscript PARSEC blackscholes xPTP
+./hw4runscript PARSEC bodytrack xPTP
+./hw4runscript PARSEC canneal xPTP
+./hw4runscript PARSEC fluidanimate xPTP
+./hw4runscript PARSEC streamcluster xPTP
+./hw4runscript PARSEC swaptions xPTP
+./hw4runscript PARSEC x264 xPTP
